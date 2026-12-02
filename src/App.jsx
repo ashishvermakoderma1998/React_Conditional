@@ -7,7 +7,7 @@ function App() {
 
   return (
     <>
-    <h1>R</h1>
+    <h1>Re</h1>
     <Goal isGoal={false} />
     </>
   )
