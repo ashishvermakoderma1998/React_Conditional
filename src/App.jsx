@@ -7,7 +7,7 @@ function App() {
 
   return (
     <>
-    <h1>React Con</h1>
+    <h1>React Cond</h1>
     <Goal isGoal={false} />
     </>
   )
